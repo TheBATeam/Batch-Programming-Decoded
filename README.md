@@ -1,6 +1,6 @@
 # Batch Programming Decoded — eBooks by Kvc
 
-A multi-part hands-on book series on Windows Batch scripting, console UI tricks, and plugins by Karanveer (`TheBATeam`).
+A multi-part hands-on book series on Windows Batch scripting, console UI tricks, and plugins by Karanveer (`TheBATeam (Now Batch-Man)`).
 
 ## Series Structure
 
