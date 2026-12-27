@@ -1,2 +1,22 @@
-# batch programming decoded - book by KVC
-Note: I am not a professional in programming, Officially - with zero theoretical knowledge I have written this book! and it is fully based on my experience with the black boxes ( computers).   so, if you don't like it just remember one thing that it's not professional at all. to know more about how and why I have written this book about batch programming; please refer to the following link: https://www.thebateam.org/learn-batch-programming-layman-style/
+# Batch Programming Decoded — eBooks by Kvc
+
+A multi-part hands-on book series on Windows Batch scripting, console UI tricks, and plugins by Karanveer (`TheBATeam`).
+
+## Series Structure
+
+| Part | Status | Contents |
+| :--- | :--- | :--- |
+| `[A Preview]` | Complete | Preview `.docx`, `.pdf`, `.rar` |
+| `Part I` | Complete | `.doc`, `.docx`, `.pdf`, `.zip` |
+| `Part II` | Complete | `.docx`, `.pdf`, `.rar` |
+| `Part III` | Complete | `.docx`, `.pdf`, `.zip` |
+| `Part IV` | Draft (In Progress) | Editable `.docx` drafts from Drive archive |
+
+## Additional Folders
+
+- `book_images/` — Source screenshots and diagrams for Parts I–III (incl. CorelDRAW source for Part III Fig 9).
+- `notes/` — Outline (`book.txt`), Part IV & V quotes, and plugin usage draft (`Why using plugins with batch.docx`).
+
+## License
+
+See [LICENSE](LICENSE).
